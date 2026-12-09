@@ -47,9 +47,9 @@ Common edits:
 
 - **Colors:** change the custom properties in `:root` at the top of `css/styles.css`.
 - **A project:** each card is an `<article class="card">` in `index.html`.
-- **Enable the CV download:** add a PDF **without phone number or age** to `assets/`
-  (`CV_Gustavo_Fraga_Apellaniz_EN.pdf`, `CV_Gustavo_Fraga_Apellaniz_FR.pdf`) and remove
-  the `hidden` attribute from the CV buttons in `index.html` and `about.html`.
+- **Update the CV:** replace `assets/CV_Gustavo_Fraga_Apellaniz_EN.pdf` with a PDF
+  **without phone number or age**. The "Download CV" buttons in `index.html` and
+  `about.html` link to that file.
 - **App privacy policy:** add a section per app under "App privacy policies" in `privacy.html`.
 
 ## Accessibility and motion
